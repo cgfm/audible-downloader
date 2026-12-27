@@ -7,4 +7,4 @@ ruff==0.17.6
 # Minimum versions for the development dependencies flagged by pip-audit.
 filelock>=4.3.2
 msgpack>=1.2.3
-urllib3>=2.8.0
+urllib3>=2.8.1
