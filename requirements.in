@@ -5,6 +5,6 @@ waitress==3.0.2
 
 # Minimum versions for the findings from the November 2026 dependency audit.
 certifi>=2026.10.18
-pillow>=13.0.0
+pillow>=13.1.0
 pyasn1>=0.6.5
 soupsieve>=4.1.4
