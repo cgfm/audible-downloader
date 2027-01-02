@@ -2,9 +2,9 @@
 bandit==1.9.4
 pip-audit==2.10.1
 pytest==9.2.0
-ruff==0.17.6
+ruff==0.17.8
 
 # Minimum versions for the development dependencies flagged by pip-audit.
-filelock>=4.3.2
+filelock>=4.7.0
 msgpack>=1.2.3
 urllib3>=2.8.1
